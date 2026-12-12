@@ -8,7 +8,7 @@ No NPM or Node.js required.
 
 from pathlib import Path
 
-__version__ = "1.0.0"
+__version__ = "1.0.2"
 
 
 def get_html_theme_path() -> str:

@@ -5,7 +5,7 @@ project = "Manticore Sphinx Theme"
 copyright = "2026, Manticore Projects"
 author = "Manticore Projects"
 version = "1.0"
-release = "1.0.0"
+release = "1.0.2"
 
 extensions = ["sphinx.ext.todo"]
 todo_include_todos = True
