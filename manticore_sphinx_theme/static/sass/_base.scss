@@ -134,7 +134,7 @@ th, td { padding: 0.6em 0.9em; text-align: left; border-bottom: 1px solid var(--
 
 th { font-weight: $weight-semi; background: var(--bst-bg-surface); color: var(--bst-text-strong); border-bottom-width: 2px; }
 
-tbody tr:hover { background: rgba(128,128,128,0.04); }
+tbody tr:hover { background: color-mix(in srgb, var(--bst-primary) 5%, transparent); }
 
 img { max-width: 100%; height: auto; }
 
@@ -151,12 +151,12 @@ blockquote {
   padding: 0.5em 1em;
   margin: 1em 0;
   color: var(--bst-text-light);
-  background: rgba(128,128,128,0.03);
+  background: color-mix(in srgb, var(--bst-primary) 4%, transparent);
   border-radius: 0 $radius $radius 0;
   p:last-child { margin-bottom: 0; }
 }
 
-::selection { background: rgba(0,119,182,0.18); color: var(--bst-text-strong); }
+::selection { background: color-mix(in srgb, var(--bst-primary) 20%, transparent); color: var(--bst-text-strong); }
 
 
 // ── Sphinx 8+ uses <section> instead of <div class="section"> ───
@@ -176,7 +176,7 @@ section { display: block; }
   margin: 1.5em 2em;
   font-style: italic;
   color: var(--bst-text-light);
-  background: rgba(128,128,128,0.03);
+  background: color-mix(in srgb, var(--bst-primary) 4%, transparent);
   border-radius: 0 $radius $radius 0;
   p:last-child { margin-bottom: 0; }
 

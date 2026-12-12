@@ -18,8 +18,8 @@ favicon           = ""
 # ── Colours (CSS custom property overrides) ───────────
 color_primary     = "#030146"
 color_accent      = "#ff420e"
-color_sidebar_bg  = "#f5f6fa"
-color_sidebar_text = "#2d2d48"
+color_sidebar_bg  = "#f5f5fa"
+color_sidebar_text = "#2e2d48"
 
 # ── Navigation ────────────────────────────────────────
 navigation_depth  = "4"

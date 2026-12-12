@@ -32,7 +32,7 @@
   &.is-collapsed { transform: translateX(100%); opacity: 0; visibility: hidden; box-shadow: none; }
 
   &::-webkit-scrollbar { width: 4px; }
-  &::-webkit-scrollbar-thumb { background: rgba(128,128,128,0.15); border-radius: 2px; }
+  &::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--bst-primary) 18%, transparent); border-radius: 2px; }
 }
 
 .bst-page-toc__heading {

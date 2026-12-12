@@ -16,7 +16,7 @@
   flex: 1 1 0; overflow-y: auto; overflow-x: hidden;
   overscroll-behavior: contain; padding-bottom: 2rem;
   &::-webkit-scrollbar { width: 5px; }
-  &::-webkit-scrollbar-thumb { background: rgba(128,128,128,0.2); border-radius: 3px; }
+  &::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--bst-primary) 22%, transparent); border-radius: 3px; }
 }
 
 .bst-sidebar__brand {
@@ -39,7 +39,7 @@
 
 .bst-sidebar__version {
   display: inline-block; font-size: $size-xsmall; font-weight: $weight-semi;
-  color: var(--bst-primary); background: rgba(3,1,70,0.08);
+  color: var(--bst-primary); background: color-mix(in srgb, var(--bst-primary) 10%, transparent);
   padding: 0.1em 0.5em; border-radius: $radius; margin-top: 0.25rem;
 }
 
@@ -56,7 +56,7 @@
   border: 1px solid var(--bst-border); border-radius: $radius; outline: none;
   transition: border-color $transition-fast, box-shadow $transition-fast;
   &::placeholder { color: var(--bst-text-light); }
-  &:focus { border-color: var(--bst-accent); box-shadow: 0 0 0 3px rgba(255,66,14,0.12); }
+  &:focus { border-color: var(--bst-accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bst-accent) 14%, transparent); }
 }
 
 .bst-sidebar__nav {
@@ -77,11 +77,11 @@
     color: var(--bst-sidebar-text); text-decoration: none;
     border-left: 3px solid transparent;
     transition: background $transition-fast, color $transition-fast, border-color $transition-fast;
-    &:hover { background: rgba(128,128,128,0.06); color: var(--bst-primary); text-decoration: none; }
+    &:hover { background: color-mix(in srgb, var(--bst-primary) 7%, transparent); color: var(--bst-primary); text-decoration: none; }
     &:visited { color: var(--bst-sidebar-text); }
     &.current {
       color: var(--bst-primary); font-weight: $weight-semi;
-      border-left-color: var(--bst-accent); background: rgba(3,1,70,0.05);
+      border-left-color: var(--bst-accent); background: color-mix(in srgb, var(--bst-primary) 7%, transparent);
     }
   }
 
@@ -92,7 +92,7 @@
 
   li.current > a {
     color: var(--bst-primary); font-weight: $weight-semi;
-    border-left-color: var(--bst-accent); background: rgba(3,1,70,0.05);
+    border-left-color: var(--bst-accent); background: color-mix(in srgb, var(--bst-primary) 7%, transparent);
   }
   li.current > ul { display: block; }
 }

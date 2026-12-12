@@ -8,6 +8,9 @@
 //  Manticore branding:
 //    Primary (dark navy):  #030146  — headings, sidebar identity
 //    Accent  (orange):     #ff420e  — links, active states, CTAs
+//
+//  Every colour is Manticore Blue or Manticore Orange at a different
+//  brightness; greys are low-saturation Manticore Blue (hue 241.7°).
 // ─────────────────────────────────────────────────────────────
 
 // ── CSS colour tokens (light defaults) ──────────────────────
@@ -16,42 +19,42 @@
   // Branding (settable via html_theme_options)
   --bst-primary:       #030146;
   --bst-accent:        #ff420e;
-  --bst-sidebar-bg:    #f5f6fa;
-  --bst-sidebar-text:  #2d2d48;
+  --bst-sidebar-bg:    #f5f5fa;
+  --bst-sidebar-text:  #2e2d48;
 
   // Surfaces
   --bst-bg:            #ffffff;
-  --bst-bg-raised:     #f5f6fa;
-  --bst-bg-surface:    #eef0f5;
-  --bst-bg-code:       #f8f8fc;
+  --bst-bg-raised:     #f5f5fa;
+  --bst-bg-surface:    #eeedf5;
+  --bst-bg-code:       #f8f8fd;
 
   // Text
-  --bst-text:          #2d2d48;
-  --bst-text-light:    #5f6580;
-  --bst-text-strong:   #0e0e2c;
+  --bst-text:          #2e2d48;
+  --bst-text-light:    #605f81;
+  --bst-text-strong:   #0e0d2b;
 
   // Borders
-  --bst-border:        #d8dbe5;
-  --bst-border-light:  #eef0f5;
+  --bst-border:        #d8d7e4;
+  --bst-border-light:  #eeedf5;
 
   // Code
-  --bst-code-inline-bg: #eef0f5;
-  --bst-code-inline-fg: #d63200;
+  --bst-code-inline-bg: #eeedf5;
+  --bst-code-inline-fg: #d6370c;
 
   // Links
   --bst-link:          var(--bst-accent);
-  --bst-link-hover:    #cc3000;
+  --bst-link-hover:    #cc350b;
 
   // Semantic (admonitions)
-  --bst-success:       #38a169;
-  --bst-warning:       #d69e2e;
-  --bst-danger:        #e53e3e;
-  --bst-info:          #3182ce;
+  --bst-success:       #030146;
+  --bst-warning:       #ff420e;
+  --bst-danger:        #cc350b;
+  --bst-info:          #030146;
 
   // Shadows
-  --bst-shadow-sm:     0 1px 2px rgba(0,0,0,0.06);
-  --bst-shadow-md:     0 2px 8px rgba(0,0,0,0.08);
-  --bst-shadow-lg:     0 4px 16px rgba(0,0,0,0.10);
+  --bst-shadow-sm:     0 1px 2px rgba(3,1,70,0.06);
+  --bst-shadow-md:     0 2px 8px rgba(3,1,70,0.08);
+  --bst-shadow-lg:     0 4px 16px rgba(3,1,70,0.10);
 
   // Content width
   --bst-content-max:   52rem;

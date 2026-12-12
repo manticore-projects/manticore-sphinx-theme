@@ -20,7 +20,7 @@ pre {
   border: 1px solid var(--bst-border); border-radius: $radius-lg;
   padding: 1em 1.25em; margin-bottom: 1.5em; overflow-x: auto;
   &::-webkit-scrollbar { height: 6px; }
-  &::-webkit-scrollbar-thumb { background: rgba(128,128,128,0.15); border-radius: 3px; }
+  &::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--bst-primary) 18%, transparent); border-radius: 3px; }
 }
 
 div.highlight, div.literal-block-wrapper {
@@ -47,26 +47,26 @@ table.highlighttable {
 
 // Pygments (Tango-based, light mode)
 .highlight {
-  .hll { background: #ffffcc; }
-  .c, .cm, .c1, .cs, .cp { color: #8f5902; font-style: italic; }
-  .k, .kn, .kp, .kr { color: #204a87; font-weight: 600; }
-  .kc, .kd, .kt { color: #204a87; }
-  .o, .ow { color: #ce5c00; }
+  .hll { background: #fff0ec; }
+  .c, .cm, .c1, .cs, .cp { color: #6d6c93; font-style: italic; }
+  .k, .kn, .kp, .kr { color: #030146; font-weight: 600; }
+  .kc, .kd, .kt { color: #030146; }
+  .o, .ow { color: var(--bst-text); }
   .n { color: var(--bst-text); }
-  .na { color: #c4a000; }
-  .nb { color: #204a87; }
-  .nc, .no, .nf, .nn { color: #000000; }
-  .nd { color: #5c35cc; }
-  .ne { color: #cc0000; font-weight: 600; }
-  .nt { color: #204a87; font-weight: 600; }
-  .nv, .bp { color: #000000; }
-  .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss { color: #4e9a06; }
-  .m, .mf, .mh, .mi, .mo { color: #0000cf; }
+  .na { color: #3e3b9b; }
+  .nb { color: #030146; }
+  .nc, .no, .nf, .nn { color: #0e0d2b; }
+  .nd { color: #3e3b9b; font-style: italic; }
+  .ne { color: #cc350b; font-weight: 600; }
+  .nt { color: #030146; font-weight: 600; }
+  .nv, .bp { color: #0e0d2b; }
+  .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss { color: #ad2d0a; }
+  .m, .mf, .mh, .mi, .mo { color: #e03a0c; }
   .p { color: var(--bst-text); }
-  .w { color: #f8f8f8; }
-  .err { color: #a40000; border-bottom: 1px dotted #ef2929; }
-  .gh { color: #000080; font-weight: 600; }
-  .gu { color: #800080; font-weight: 600; }
-  .gd { color: #a40000; }
-  .gi { color: #00a000; }
+  .w { color: var(--bst-bg-code); }
+  .err { color: #cc350b; border-bottom: 1px dotted #ff420e; }
+  .gh { color: #030146; font-weight: 600; }
+  .gu { color: #3e3b9b; font-weight: 600; }
+  .gd { color: #cc350b; }
+  .gi { color: #030146; }
 }
