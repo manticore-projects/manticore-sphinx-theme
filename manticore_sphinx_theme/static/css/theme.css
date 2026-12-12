@@ -1015,7 +1015,7 @@ div.code-block-caption {
   border-radius: 6px 6px 0 0;
   padding: 0.4em 1em;
 }
-div.code-block-caption + div.highlight pre {
+div.code-block-caption + div.highlight pre, div.code-block-caption + div[class^=highlight-] pre {
   border-top-left-radius: 0;
   border-top-right-radius: 0;
 }
@@ -1048,10 +1048,14 @@ table.highlighttable td.code pre {
   border-radius: 0 6px 6px 0;
 }
 
+body .highlight {
+  background: transparent;
+}
+
 .highlight .hll {
   background: #fff0ec;
 }
-.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs, .highlight .cp {
+.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs, .highlight .cp, .highlight .ch, .highlight .cpf {
   color: #6d6c93;
   font-style: italic;
 }
@@ -1074,7 +1078,7 @@ table.highlighttable td.code pre {
 .highlight .nb {
   color: #030146;
 }
-.highlight .nc, .highlight .no, .highlight .nf, .highlight .nn {
+.highlight .nc, .highlight .no, .highlight .nf, .highlight .nn, .highlight .nx, .highlight .py, .highlight .ni, .highlight .nl, .highlight .fm {
   color: #0e0d2b;
 }
 .highlight .nd {
@@ -1089,13 +1093,13 @@ table.highlighttable td.code pre {
   color: #030146;
   font-weight: 600;
 }
-.highlight .nv, .highlight .bp {
+.highlight .nv, .highlight .bp, .highlight .vc, .highlight .vg, .highlight .vi, .highlight .vm {
   color: #0e0d2b;
 }
-.highlight .s, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .sh, .highlight .s2, .highlight .s1, .highlight .se, .highlight .si, .highlight .sx, .highlight .sr, .highlight .ss {
+.highlight .s, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .sh, .highlight .s2, .highlight .s1, .highlight .se, .highlight .si, .highlight .sx, .highlight .sr, .highlight .ss, .highlight .sa, .highlight .dl {
   color: #ad2d0a;
 }
-.highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo {
+.highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo, .highlight .mb, .highlight .il {
   color: #e03a0c;
 }
 .highlight .p {
@@ -1106,7 +1110,24 @@ table.highlighttable td.code pre {
 }
 .highlight .err {
   color: #cc350b;
+  border: none;
   border-bottom: 1px dotted #ff420e;
+}
+.highlight .ge {
+  font-style: italic;
+}
+.highlight .gs {
+  font-weight: 600;
+}
+.highlight .go {
+  color: var(--bst-text-light);
+}
+.highlight .gp {
+  color: #030146;
+  font-weight: 600;
+}
+.highlight .gr, .highlight .gt {
+  color: #cc350b;
 }
 .highlight .gh {
   color: #030146;
@@ -2183,7 +2204,7 @@ html[data-theme=dark] {
   html:not([data-theme=light]) .highlight .hll {
     background: #2e130b;
   }
-  html:not([data-theme=light]) .highlight .c, html:not([data-theme=light]) .highlight .cm, html:not([data-theme=light]) .highlight .c1, html:not([data-theme=light]) .highlight .cs, html:not([data-theme=light]) .highlight .cp {
+  html:not([data-theme=light]) .highlight .c, html:not([data-theme=light]) .highlight .cm, html:not([data-theme=light]) .highlight .c1, html:not([data-theme=light]) .highlight .cs, html:not([data-theme=light]) .highlight .cp, html:not([data-theme=light]) .highlight .ch, html:not([data-theme=light]) .highlight .cpf {
     color: #7d7d9b;
   }
   html:not([data-theme=light]) .highlight .k, html:not([data-theme=light]) .highlight .kn, html:not([data-theme=light]) .highlight .kp, html:not([data-theme=light]) .highlight .kr, html:not([data-theme=light]) .highlight .kc, html:not([data-theme=light]) .highlight .kd, html:not([data-theme=light]) .highlight .kt {
@@ -2198,7 +2219,7 @@ html[data-theme=dark] {
   html:not([data-theme=light]) .highlight .nb {
     color: #aeaee0;
   }
-  html:not([data-theme=light]) .highlight .nc, html:not([data-theme=light]) .highlight .no, html:not([data-theme=light]) .highlight .nf, html:not([data-theme=light]) .highlight .nn {
+  html:not([data-theme=light]) .highlight .nc, html:not([data-theme=light]) .highlight .no, html:not([data-theme=light]) .highlight .nf, html:not([data-theme=light]) .highlight .nn, html:not([data-theme=light]) .highlight .nx, html:not([data-theme=light]) .highlight .py, html:not([data-theme=light]) .highlight .ni, html:not([data-theme=light]) .highlight .nl, html:not([data-theme=light]) .highlight .fm {
     color: #e4e4f1;
   }
   html:not([data-theme=light]) .highlight .nd {
@@ -2210,10 +2231,10 @@ html[data-theme=dark] {
   html:not([data-theme=light]) .highlight .nt {
     color: #aeaee0;
   }
-  html:not([data-theme=light]) .highlight .s, html:not([data-theme=light]) .highlight .sb, html:not([data-theme=light]) .highlight .sc, html:not([data-theme=light]) .highlight .sd, html:not([data-theme=light]) .highlight .sh, html:not([data-theme=light]) .highlight .s2, html:not([data-theme=light]) .highlight .s1, html:not([data-theme=light]) .highlight .se, html:not([data-theme=light]) .highlight .si, html:not([data-theme=light]) .highlight .sx, html:not([data-theme=light]) .highlight .sr, html:not([data-theme=light]) .highlight .ss {
+  html:not([data-theme=light]) .highlight .s, html:not([data-theme=light]) .highlight .sb, html:not([data-theme=light]) .highlight .sc, html:not([data-theme=light]) .highlight .sd, html:not([data-theme=light]) .highlight .sh, html:not([data-theme=light]) .highlight .s2, html:not([data-theme=light]) .highlight .s1, html:not([data-theme=light]) .highlight .se, html:not([data-theme=light]) .highlight .si, html:not([data-theme=light]) .highlight .sx, html:not([data-theme=light]) .highlight .sr, html:not([data-theme=light]) .highlight .ss, html:not([data-theme=light]) .highlight .sa, html:not([data-theme=light]) .highlight .dl {
     color: #ff9f81;
   }
-  html:not([data-theme=light]) .highlight .m, html:not([data-theme=light]) .highlight .mf, html:not([data-theme=light]) .highlight .mh, html:not([data-theme=light]) .highlight .mi, html:not([data-theme=light]) .highlight .mo {
+  html:not([data-theme=light]) .highlight .m, html:not([data-theme=light]) .highlight .mf, html:not([data-theme=light]) .highlight .mh, html:not([data-theme=light]) .highlight .mi, html:not([data-theme=light]) .highlight .mo, html:not([data-theme=light]) .highlight .mb, html:not([data-theme=light]) .highlight .il {
     color: #ff6b3d;
   }
   html:not([data-theme=light]) .highlight .err {
@@ -2232,11 +2253,23 @@ html[data-theme=dark] {
   html:not([data-theme=light]) .highlight .gu {
     color: #9191ca;
   }
+  html:not([data-theme=light]) .highlight .nv, html:not([data-theme=light]) .highlight .bp, html:not([data-theme=light]) .highlight .vc, html:not([data-theme=light]) .highlight .vg, html:not([data-theme=light]) .highlight .vi, html:not([data-theme=light]) .highlight .vm {
+    color: #e4e4f1;
+  }
+  html:not([data-theme=light]) .highlight .go {
+    color: var(--bst-text-light);
+  }
+  html:not([data-theme=light]) .highlight .gp {
+    color: #aeaee0;
+  }
+  html:not([data-theme=light]) .highlight .gr, html:not([data-theme=light]) .highlight .gt {
+    color: #ff8964;
+  }
 }
 html[data-theme=dark] .highlight .hll {
   background: #2e130b;
 }
-html[data-theme=dark] .highlight .c, html[data-theme=dark] .highlight .cm, html[data-theme=dark] .highlight .c1, html[data-theme=dark] .highlight .cs, html[data-theme=dark] .highlight .cp {
+html[data-theme=dark] .highlight .c, html[data-theme=dark] .highlight .cm, html[data-theme=dark] .highlight .c1, html[data-theme=dark] .highlight .cs, html[data-theme=dark] .highlight .cp, html[data-theme=dark] .highlight .ch, html[data-theme=dark] .highlight .cpf {
   color: #7d7d9b;
 }
 html[data-theme=dark] .highlight .k, html[data-theme=dark] .highlight .kn, html[data-theme=dark] .highlight .kp, html[data-theme=dark] .highlight .kr, html[data-theme=dark] .highlight .kc, html[data-theme=dark] .highlight .kd, html[data-theme=dark] .highlight .kt {
@@ -2251,7 +2284,7 @@ html[data-theme=dark] .highlight .na {
 html[data-theme=dark] .highlight .nb {
   color: #aeaee0;
 }
-html[data-theme=dark] .highlight .nc, html[data-theme=dark] .highlight .no, html[data-theme=dark] .highlight .nf, html[data-theme=dark] .highlight .nn {
+html[data-theme=dark] .highlight .nc, html[data-theme=dark] .highlight .no, html[data-theme=dark] .highlight .nf, html[data-theme=dark] .highlight .nn, html[data-theme=dark] .highlight .nx, html[data-theme=dark] .highlight .py, html[data-theme=dark] .highlight .ni, html[data-theme=dark] .highlight .nl, html[data-theme=dark] .highlight .fm {
   color: #e4e4f1;
 }
 html[data-theme=dark] .highlight .nd {
@@ -2263,10 +2296,10 @@ html[data-theme=dark] .highlight .ne {
 html[data-theme=dark] .highlight .nt {
   color: #aeaee0;
 }
-html[data-theme=dark] .highlight .s, html[data-theme=dark] .highlight .sb, html[data-theme=dark] .highlight .sc, html[data-theme=dark] .highlight .sd, html[data-theme=dark] .highlight .sh, html[data-theme=dark] .highlight .s2, html[data-theme=dark] .highlight .s1, html[data-theme=dark] .highlight .se, html[data-theme=dark] .highlight .si, html[data-theme=dark] .highlight .sx, html[data-theme=dark] .highlight .sr, html[data-theme=dark] .highlight .ss {
+html[data-theme=dark] .highlight .s, html[data-theme=dark] .highlight .sb, html[data-theme=dark] .highlight .sc, html[data-theme=dark] .highlight .sd, html[data-theme=dark] .highlight .sh, html[data-theme=dark] .highlight .s2, html[data-theme=dark] .highlight .s1, html[data-theme=dark] .highlight .se, html[data-theme=dark] .highlight .si, html[data-theme=dark] .highlight .sx, html[data-theme=dark] .highlight .sr, html[data-theme=dark] .highlight .ss, html[data-theme=dark] .highlight .sa, html[data-theme=dark] .highlight .dl {
   color: #ff9f81;
 }
-html[data-theme=dark] .highlight .m, html[data-theme=dark] .highlight .mf, html[data-theme=dark] .highlight .mh, html[data-theme=dark] .highlight .mi, html[data-theme=dark] .highlight .mo {
+html[data-theme=dark] .highlight .m, html[data-theme=dark] .highlight .mf, html[data-theme=dark] .highlight .mh, html[data-theme=dark] .highlight .mi, html[data-theme=dark] .highlight .mo, html[data-theme=dark] .highlight .mb, html[data-theme=dark] .highlight .il {
   color: #ff6b3d;
 }
 html[data-theme=dark] .highlight .err {
@@ -2284,6 +2317,18 @@ html[data-theme=dark] .highlight .gh {
 }
 html[data-theme=dark] .highlight .gu {
   color: #9191ca;
+}
+html[data-theme=dark] .highlight .nv, html[data-theme=dark] .highlight .bp, html[data-theme=dark] .highlight .vc, html[data-theme=dark] .highlight .vg, html[data-theme=dark] .highlight .vi, html[data-theme=dark] .highlight .vm {
+  color: #e4e4f1;
+}
+html[data-theme=dark] .highlight .go {
+  color: var(--bst-text-light);
+}
+html[data-theme=dark] .highlight .gp {
+  color: #aeaee0;
+}
+html[data-theme=dark] .highlight .gr, html[data-theme=dark] .highlight .gt {
+  color: #ff8964;
 }
 
 @media (prefers-color-scheme: dark) {

@@ -33,7 +33,8 @@ div.code-block-caption {
   font-size: $size-xsmall; font-weight: $weight-semi; color: var(--bst-text-light);
   background: var(--bst-bg-surface); border: 1px solid var(--bst-border);
   border-bottom: none; border-radius: $radius-lg $radius-lg 0 0; padding: 0.4em 1em;
-  + div.highlight pre { border-top-left-radius: 0; border-top-right-radius: 0; }
+  // Sphinx wraps the block in div.highlight-<lang> > div.highlight, so match both levels
+  + div.highlight pre, + div[class^="highlight-"] pre { border-top-left-radius: 0; border-top-right-radius: 0; }
 }
 
 .linenodiv pre { background: transparent; border: none; padding-right: 0.75em; color: var(--bst-text-light); user-select: none; }
@@ -45,26 +46,35 @@ table.highlighttable {
   td.code pre { border-left: none; border-radius: 0 $radius-lg $radius-lg 0; }
 }
 
-// Pygments (Tango-based, light mode)
+// Sphinx's pygments.css paints .highlight (square) behind the rounded <pre>,
+// which shows as light corners in dark mode — keep the wrapper transparent.
+body .highlight { background: transparent; }
+
+// Pygments — Manticore Blue / Orange only (light mode)
 .highlight {
   .hll { background: #fff0ec; }
-  .c, .cm, .c1, .cs, .cp { color: #6d6c93; font-style: italic; }
+  .c, .cm, .c1, .cs, .cp, .ch, .cpf { color: #6d6c93; font-style: italic; }
   .k, .kn, .kp, .kr { color: #030146; font-weight: 600; }
   .kc, .kd, .kt { color: #030146; }
   .o, .ow { color: var(--bst-text); }
   .n { color: var(--bst-text); }
   .na { color: #3e3b9b; }
   .nb { color: #030146; }
-  .nc, .no, .nf, .nn { color: #0e0d2b; }
+  .nc, .no, .nf, .nn, .nx, .py, .ni, .nl, .fm { color: #0e0d2b; }
   .nd { color: #3e3b9b; font-style: italic; }
   .ne { color: #cc350b; font-weight: 600; }
   .nt { color: #030146; font-weight: 600; }
-  .nv, .bp { color: #0e0d2b; }
-  .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss { color: #ad2d0a; }
-  .m, .mf, .mh, .mi, .mo { color: #e03a0c; }
+  .nv, .bp, .vc, .vg, .vi, .vm { color: #0e0d2b; }
+  .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss, .sa, .dl { color: #ad2d0a; }
+  .m, .mf, .mh, .mi, .mo, .mb, .il { color: #e03a0c; }
   .p { color: var(--bst-text); }
   .w { color: var(--bst-bg-code); }
-  .err { color: #cc350b; border-bottom: 1px dotted #ff420e; }
+  .err { color: #cc350b; border: none; border-bottom: 1px dotted #ff420e; }
+  .ge { font-style: italic; }
+  .gs { font-weight: 600; }
+  .go { color: var(--bst-text-light); }
+  .gp { color: #030146; font-weight: 600; }
+  .gr, .gt { color: #cc350b; }
   .gh { color: #030146; font-weight: 600; }
   .gu { color: #3e3b9b; font-weight: 600; }
   .gd { color: #cc350b; }

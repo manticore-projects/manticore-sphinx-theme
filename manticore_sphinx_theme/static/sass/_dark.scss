@@ -98,43 +98,51 @@ html[data-theme="dark"] {
 @media (prefers-color-scheme: dark) {
   html:not([data-theme="light"]) .highlight {
     .hll { background: #2e130b; }
-    .c, .cm, .c1, .cs, .cp { color: #7d7d9b; }
+    .c, .cm, .c1, .cs, .cp, .ch, .cpf { color: #7d7d9b; }
     .k, .kn, .kp, .kr, .kc, .kd, .kt { color: #aeaee0; }
     .o, .ow { color: var(--bst-text); }
     .na { color: #9191ca; }
     .nb { color: #aeaee0; }
-    .nc, .no, .nf, .nn { color: #e4e4f1; }
+    .nc, .no, .nf, .nn, .nx, .py, .ni, .nl, .fm { color: #e4e4f1; }
     .nd { color: #9191ca; }
     .ne { color: #ff8964; }
     .nt { color: #aeaee0; }
-    .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss { color: #ff9f81; }
-    .m, .mf, .mh, .mi, .mo { color: #ff6b3d; }
+    .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss, .sa, .dl { color: #ff9f81; }
+    .m, .mf, .mh, .mi, .mo, .mb, .il { color: #ff6b3d; }
     .err { color: #ff8964; border-bottom-color: #ff8964; }
     .gd { color: #ff8964; }
     .gi { color: #aeaee0; }
     .gh { color: #aeaee0; }
     .gu { color: #9191ca; }
+    .nv, .bp, .vc, .vg, .vi, .vm { color: #e4e4f1; }
+    .go { color: var(--bst-text-light); }
+    .gp { color: #aeaee0; }
+    .gr, .gt { color: #ff8964; }
   }
 }
 
 html[data-theme="dark"] .highlight {
   .hll { background: #2e130b; }
-  .c, .cm, .c1, .cs, .cp { color: #7d7d9b; }
+  .c, .cm, .c1, .cs, .cp, .ch, .cpf { color: #7d7d9b; }
   .k, .kn, .kp, .kr, .kc, .kd, .kt { color: #aeaee0; }
   .o, .ow { color: var(--bst-text); }
   .na { color: #9191ca; }
   .nb { color: #aeaee0; }
-  .nc, .no, .nf, .nn { color: #e4e4f1; }
+  .nc, .no, .nf, .nn, .nx, .py, .ni, .nl, .fm { color: #e4e4f1; }
   .nd { color: #9191ca; }
   .ne { color: #ff8964; }
   .nt { color: #aeaee0; }
-  .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss { color: #ff9f81; }
-  .m, .mf, .mh, .mi, .mo { color: #ff6b3d; }
+  .s, .sb, .sc, .sd, .sh, .s2, .s1, .se, .si, .sx, .sr, .ss, .sa, .dl { color: #ff9f81; }
+  .m, .mf, .mh, .mi, .mo, .mb, .il { color: #ff6b3d; }
   .err { color: #ff8964; border-bottom-color: #ff8964; }
   .gd { color: #ff8964; }
   .gi { color: #aeaee0; }
   .gh { color: #aeaee0; }
   .gu { color: #9191ca; }
+  .nv, .bp, .vc, .vg, .vi, .vm { color: #e4e4f1; }
+  .go { color: var(--bst-text-light); }
+  .gp { color: #aeaee0; }
+  .gr, .gt { color: #ff8964; }
 }
 
 
